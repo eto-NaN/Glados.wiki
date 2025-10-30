@@ -17,6 +17,19 @@ Int[2] my_array = [6; 7];
 
 Float<2> my_vector = <6.7, 6.7>;
 ```
+We also handle Tuples, Tuples are used to store multiple items in a single variable.
+
+Tuples are used to store multiple items in a single variable.
+
+```python
+|Int, String| my_typle;
+
+my_typle|0| = 6;
+my_typle|1| = "7";
+print(my_typle|0|); //-> 6
+print(my_typle|1|); //-> 7
+```
+
 ## Operations
 
 You can operate multiple operations between different types like substractions, sums, multiplications, divisions etc...
