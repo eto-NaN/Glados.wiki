@@ -28,10 +28,60 @@ Funk main() -> Int {
 
 Result:
 
-```bash
+```txt
 (6, 7)
 (7, 6)
 ```
 
-## References in vectors, arrays, tuples and strukts.
+## References in vektors, arrays, tuples and strukts.
 
+By default, elements inside vektors, arrays, tuples and strukts are references. That means every change you make to an element in a function is applied globally.
+
+For instance:
+
+```Python
+Funk change(Int<4> arr) -> Int {
+    arr[1] = 67;
+    Return 0;
+}
+
+Funk main() -> Int {
+    Int<4> arr = <0, 0, 0, 0>;
+
+    print(arr);
+    change(arr);
+    print(arr);
+    Return 0;
+}
+```
+
+Result:
+```txt
+[0,0,0,0]
+[0,67,0,0]
+```
+
+You can prevent this from happening by storing konst values in your vektor / array / tuple / strukt:
+
+```python
+Funk change(Int<4> arr) -> Int {
+    arr[1] = 67;
+    Return 0;
+}
+
+Funk main() -> Int {
+    Int Konst <4> arr = <0, 0, 0, 0>;
+
+    print(arr);
+    change(arr);
+    print(arr);
+    Return 0;
+}
+```
+
+Result:
+
+```txt
+[0,0,0,0]
+[0,0,0,0]
+```
