@@ -72,7 +72,7 @@ Represents a single bytecode instruction executed by the Kong VM.
 #### Jumps / Flow Control
 | Instruction | Description |
 |--------------|--------------|
-| `Jump Int` | Jump unconditionally to an instruction index |
+| `Jump Int` | Add the value of the int to the instruction pointer |
 | `JumpIfFalse Int` | Jump if top of stack is false |
 | `JumpIfTrue Int` | Jump if top of stack is true |
 
