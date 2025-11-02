@@ -212,7 +212,6 @@ This document provides a formal description of the Kong programming language gra
                          | <primary-expression> "-="  <expression>
                          | <primary-expression> "*="  <expression>
                          | <primary-expression> "/="  <expression>
-                         | <primary-expression> "^="  <expression>
                          | <primary-expression> "%="  <expression>
 
 <infix-expression> ::= <expression> "`" <identifier> "`" <expression>
