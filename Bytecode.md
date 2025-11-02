@@ -179,3 +179,23 @@ Each constructor is encoded as a `Word8` tag followed by its serialized data.
 - `DataStruct.Bytecode.Number`
 - `DataStruct.Bytecode.Op`
 - `DataStruct.Bytecode.Syscall`
+
+
+here is some sample of bytecode
+
+(i++) function for exemple
+```
+SetVar "i"
+PushEnv "i"
+LoadRef
+SetVar "tmp"
+PushEnv "i"
+LoadRef
+Push (VNumber (VInt 1))
+DoOp Add
+PushEnv "i"
+StoreRef
+PushEnv "tmp"
+Ret
+```
+
