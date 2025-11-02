@@ -3,5 +3,4 @@
 * [Functions](https://github.com/PierrePruvost03/Glados/wiki/Functions)
 * [References](https://github.com/PierrePruvost03/Glados/wiki/References)
 * [Traits](https://github.com/PierrePruvost03/Glados/wiki/Traits)
-* Standard Lib
-* Exemples
+* [Standard Lib](https://github.com/PierrePruvost03/Glados/wiki/Standard_Lib)
