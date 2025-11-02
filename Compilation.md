@@ -1,6 +1,7 @@
 # Kong Compilation (Kongpilation)
 
-[Kongpilation](images/compilation.png)
+[Kongpilation]
+![Kongpilation](images/compilation.png)
 
 ## Parsing
 
