@@ -55,10 +55,10 @@ This document provides a formal description of the Kong programming language gra
 ### Operators
 
 ```bnf
-<infix-operator> ::= "+" | "-" | "*" | "/" | "%" | "^" 
+<infix-operator> ::= "+" | "-" | "*" | "/" | "%" 
                   | "==" | "!=" | "<" | ">" | "<=" | ">=" 
                   | "&&" | "||" | "!" | "&" | "?"
-<assignment-operator> ::= "=" | "+=" | "-=" | "*=" | "/=" | "^=" | "%="
+<assignment-operator> ::= "=" | "+=" | "-=" | "*=" | "/=" | "%="
 <increment-operator> ::= "++"
 ```
 
@@ -310,7 +310,7 @@ This document provides a formal description of the Kong programming language gra
 8. **Logical AND**: `&&`
 9. **Logical OR**: `||`
 10. **Infix functions**: `` `func` ``
-11. **Assignment**: `=`, `+=`, `-=`, `*=`, `/=`, `^=`, `%=`
+11. **Assignment**: `=`, `+=`, `-=`, `*=`, `/=`, `%=`
 
 ## Semantic Rules
 
